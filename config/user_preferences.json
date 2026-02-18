@@ -37,15 +37,15 @@
   "audio_files": {
     "_comment": "Paths relative to audio/ directory. Use 'default/' for built-in files or 'custom/' for your own.",
 
-    "notification": "default/notification-urgent.mp3",
-    "stop": "default/task-complete.mp3",
+    "notification": ["custom/something-need-doing.mp3", "custom/warcraft-2-more-work.mp3", "custom/work-work.mp3", "custom/no-time-for-play.mp3"],
+    "stop": ["custom/work-complete.mp3", "custom/ok.mp3", "custom/we-need-more-gold.mp3"],
     "pretooluse": "default/task-starting.mp3",
     "posttooluse": "default/task-progress.mp3",
     "userpromptsubmit": "default/prompt-received.mp3",
-    "subagent_stop": "default/subagent-complete.mp3",
+    "subagent_stop": ["custom/work-complete.mp3", "custom/ok.mp3", "custom/i-ll-try.mp3"],
     "precompact": "default/notification-info.mp3",
-    "session_start": "default/session-start.mp3",
-    "session_end": "default/session-end.mp3"
+    "session_start": "custom/ready-to-work.mp3",
+    "session_end": ["custom/me-not-that-kind-of-orc.mp3", "custom/why-not.mp3"]
   },
 
   "playback_settings": {
