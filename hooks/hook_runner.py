@@ -16,6 +16,7 @@ Environment Variables:
 
 import json
 import os
+import random
 import sys
 import time
 import subprocess
@@ -323,6 +324,10 @@ def get_audio_file(hook_type: str) -> Optional[Path]:
     default_file = DEFAULT_AUDIO_FILES.get(hook_type, "notification-info.mp3")
     audio_files = config.get("audio_files", {})
     audio_path = audio_files.get(hook_type, f"default/{default_file}")
+
+    # If audio_path is a list, pick one at random
+    if isinstance(audio_path, list):
+        audio_path = random.choice(audio_path)
 
     # Build full path
     full_path = AUDIO_DIR / audio_path
